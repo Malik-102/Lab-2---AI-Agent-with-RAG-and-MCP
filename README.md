@@ -1,8 +1,8 @@
 # HCCDA-AI Final Lab 2 — Campus Mart Assistant
 
 ## Student Information
-- **Name:** Usman
-- **Roll Number:** 1053
+- **Name:** Usman Ali
+- **Roll Number:
 - **Class:** Morning A Class
 
 ## Project Overview
